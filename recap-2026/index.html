@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachu &amp; Achu — Our 2026 Recap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Persistent Top Navigation Icons (Home + Background Music Toggle) -->
+  <header class="top-controls" aria-label="Recap Controls">
+    <button type="button" id="home-btn" class="circle-icon-btn" title="Back to Cover" aria-label="Back to Cover">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5L12 3l9 7.5" />
+        <path d="M5.5 9.5V20h13V9.5" />
+      </svg>
+    </button>
+
+    <button type="button" id="bg-sound-btn" class="circle-icon-btn" title="Toggle Background Music (Kho Gaye)" aria-label="Toggle Background Music">
+      <svg id="sound-icon-bars" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+        <line x1="5" y1="10" x2="5" y2="14" class="eq-bar eq-1" />
+        <line x1="9.5" y1="7" x2="9.5" y2="17" class="eq-bar eq-2" />
+        <line x1="14" y1="5" x2="14" y2="19" class="eq-bar eq-3" />
+        <line x1="18.5" y1="9" x2="18.5" y2="15" class="eq-bar eq-4" />
+      </svg>
+    </button>
+  </header>
+
+  <!-- Hidden Persistent YouTube Background Player (Kho Gaye) -->
+  <div id="bg-yt-host" class="sr-only-player" aria-hidden="true"></div>
+
+  <main class="stage">
+    <!-- =================================================================== -->
+    <!-- SCREEN 1: VINYL COVER                                               -->
+    <!-- =================================================================== -->
+    <section id="screen-cover" class="screen screen--active" aria-label="2026 Recap Cover">
+      <div class="cover-vinyl-wrap">
+        <div id="cover-vinyl" class="cover-vinyl">
+          <div class="vinyl-grooves"></div>
+          <div class="vinyl-sheen"></div>
+          <!-- Curved Top & Bottom Vinyl Arc Typography -->
+          <svg class="vinyl-arc-svg" viewBox="0 0 320 320" aria-hidden="true">
+            <defs>
+              <path id="topArc" d="M 46,160 A 114,114 0 0,1 274,160" />
+              <path id="bottomArc" d="M 38,164 A 122,122 0 0,0 282,164" />
+            </defs>
+            <text class="vinyl-arc-text">
+              <textPath href="#topArc" startOffset="50%" text-anchor="middle">our 2026 recap</textPath>
+            </text>
+            <text class="vinyl-arc-text vinyl-arc-text--italic">
+              <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">these memories make me smile</textPath>
+            </text>
+          </svg>
+          <div class="cover-vinyl-label">
+            <span id="cover-names" class="cover-names">Sachu &amp; Achu</span>
+            <span class="vinyl-hole"></span>
+          </div>
+        </div>
+
+        <!-- Tonearm on Right -->
+        <svg class="cover-tonearm" viewBox="0 0 110 190" aria-hidden="true">
+          <circle cx="72" cy="34" r="22" fill="#891c27" stroke="#d5b8b8" stroke-width="2" />
+          <circle cx="72" cy="34" r="9" fill="#d8cfcf" />
+          <path d="M68,46 L52,128 L34,158" fill="none" stroke="#c82938" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M68,46 L52,128 L34,158" fill="none" stroke="#e8b8bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="24" y="152" width="18" height="22" rx="4" transform="rotate(26 33 163)" fill="#e8dfdf" stroke="#62141c" stroke-width="1.5" />
+        </svg>
+      </div>
+
+      <button type="button" id="start-recap-btn" class="cream-pill-btn">
+        Start our recap <span aria-hidden="true">→</span>
+      </button>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 2: PICK A SURPRISE (3 GIFTS HUB)                             -->
+    <!-- =================================================================== -->
+    <section id="screen-hub" class="screen" aria-label="Pick a Surprise" hidden>
+      <p id="hub-kicker" class="eyebrow">THREE THINGS FROM OUR YEAR</p>
+      <h1 id="hub-title" class="serif-title">Pick a <em>surprise</em></h1>
+
+      <div class="gifts-row">
+        <!-- Gift 1: Camera -->
+        <button type="button" class="gift-tile" data-gift="memories">
+          <span class="gift-icon-box">
+            <svg viewBox="0 0 96 76" width="84" height="66" aria-hidden="true">
+              <rect x="10" y="18" width="76" height="50" rx="11" fill="#e95770" stroke="#fff2ef" stroke-width="2" />
+              <rect x="22" y="10" width="22" height="10" rx="4" fill="#d33d57" stroke="#fff2ef" stroke-width="1.8" />
+              <circle cx="48" cy="43" r="16" fill="#5e1220" stroke="#fff2ef" stroke-width="2.5" />
+              <circle cx="48" cy="43" r="9" fill="#9e2a41" />
+              <circle cx="44" cy="39" r="3" fill="#ffd9e0" />
+              <circle cx="72" cy="29" r="4" fill="#ffe6b5" />
+            </svg>
+          </span>
+          <span class="gift-label">1. Our memories</span>
+          <span class="gift-badge" id="badge-memories"></span>
+        </button>
+
+        <!-- Gift 2: Cassette -->
+        <button type="button" class="gift-tile" data-gift="song">
+          <span class="gift-icon-box">
+            <svg viewBox="0 0 96 76" width="84" height="66" aria-hidden="true">
+              <rect x="8" y="14" width="80" height="50" rx="9" fill="#f3e6da" stroke="#a63c46" stroke-width="2" />
+              <rect x="16" y="21" width="64" height="24" rx="4" fill="#b43945" />
+              <circle cx="34" cy="33" r="7" fill="#f3e6da" />
+              <circle cx="62" cy="33" r="7" fill="#f3e6da" />
+              <rect x="42" y="29" width="12" height="8" rx="2" fill="#541219" />
+              <path d="M22,64 L28,53 L68,53 L74,64 Z" fill="#d7c2b3" />
+            </svg>
+          </span>
+          <span class="gift-label">2. Our song</span>
+          <span class="gift-badge" id="badge-song"></span>
+        </button>
+
+        <!-- Gift 3: Wax-Seal Envelope -->
+        <button type="button" class="gift-tile" data-gift="message">
+          <span class="gift-icon-box">
+            <svg viewBox="0 0 96 76" width="84" height="66" aria-hidden="true">
+              <rect x="10" y="16" width="76" height="48" rx="7" fill="#f4ead9" stroke="#d9c6b0" stroke-width="2" />
+              <path d="M12,18 L48,45 L84,18" fill="none" stroke="#c9b29a" stroke-width="2" />
+              <circle cx="48" cy="43" r="9" fill="#a81d2b" />
+              <text x="48" y="46.5" text-anchor="middle" font-size="9" fill="#fce8e6" font-family="serif">♥</text>
+            </svg>
+          </span>
+          <span class="gift-label">3. A message<br />for you</span>
+          <span class="gift-badge" id="badge-message"></span>
+        </button>
+      </div>
+
+      <p id="hub-progress" class="hub-progress">0 of 3 opened</p>
+
+      <!-- Unlocked Pixel Heart Button once all 3 gifts are opened -->
+      <button type="button" id="hub-pixel-heart-btn" class="pixel-heart-btn is-hidden" aria-label="Open final wishes">
+        <svg class="pixel-heart-svg" viewBox="0 0 13 12" shape-rendering="crispEdges" aria-hidden="true">
+          <path d="M2 1h3v1h1v1h1V2h1V1h3v1h1v3h-1v2h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V5H1V2h1V1z" fill="#e85a6f" stroke="#fff2ef" stroke-width="0.45" />
+          <rect x="3" y="3" width="1" height="1" fill="#ffc4cf" />
+        </svg>
+        <span class="pixel-heart-hint">Tap the heart</span>
+      </button>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 3: GIFT 1 — POLAROID MEMORIES                                -->
+    <!-- =================================================================== -->
+    <section id="screen-memories" class="screen" aria-label="Our Most Precious Moments" hidden>
+      <p class="eyebrow">OUR MEMORIES • 2026</p>
+      <h2 class="serif-title">Our most <em>precious</em> moments</h2>
+
+      <div id="polaroid-scatter" class="polaroid-scatter">
+        <!-- Rendered by script.js -->
+      </div>
+
+      <p class="hint-text">Tap any photo to see it up close</p>
+      <button type="button" class="cream-pill-btn js-back-hub">Back to surprises ✓</button>
+    </section>
+
+    <!-- Polaroid Zoom Modal -->
+    <div id="polaroid-modal" class="polaroid-modal is-hidden" role="dialog" aria-modal="true" aria-label="Zoomed Polaroid">
+      <div class="polaroid-modal-card">
+        <div class="polaroid-modal-photo">
+          <img id="modal-photo-img" alt="Zoomed couple memory" />
+        </div>
+        <p id="modal-photo-caption" class="polaroid-modal-caption"></p>
+        <span class="modal-close-hint">Tap anywhere to close</span>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 4: GIFT 2 — OUR SONG OF 2026 (ENNA SONA)                     -->
+    <!-- =================================================================== -->
+    <section id="screen-song" class="screen" aria-label="Our Song of 2026" hidden>
+      <p class="eyebrow">OUR SONG • 2026</p>
+      <h2 class="serif-title">Our song of <em>2026</em></h2>
+      <p class="sub-serif">The one we played the most this year</p>
+
+      <div class="song-card-wrap">
+        <div id="song-card-disc" class="song-card-disc" aria-hidden="true"></div>
+        <div class="song-card">
+          <div id="featured-yt-frame" class="featured-yt-frame"></div>
+          <div class="song-card-footer">
+            <div>
+              <h3 id="featured-song-title" class="song-title">Enna Sona</h3>
+              <p id="featured-song-artist" class="song-artist">A.R. Rahman, Arijit Singh</p>
+            </div>
+            <button type="button" id="song-like-btn" class="song-like-btn" aria-label="Like song">♡</button>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="cream-pill-btn js-back-hub">Back to surprises ✓</button>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 5A: GIFT 3 PART 1 — WAX-SEALED ENVELOPE & LETTER             -->
+    <!-- =================================================================== -->
+    <section id="screen-letter" class="screen" aria-label="Words I Meant to Say" hidden>
+      <p class="eyebrow">A MESSAGE FOR YOU • IN WORDS</p>
+      <h2 class="serif-title">Words I <em>meant</em> to say</h2>
+
+      <div class="envelope-stage">
+        <!-- Closed Envelope -->
+        <button type="button" id="envelope-btn" class="wax-envelope" aria-label="Open envelope">
+          <span class="env-flap"></span>
+          <span id="env-initial" class="env-initial">S</span>
+          <span class="env-seal" aria-hidden="true">♥</span>
+          <span class="env-tap-hint">Tap to open</span>
+        </button>
+
+        <!-- Opened Letter Card -->
+        <article id="letter-card" class="letter-card is-hidden" aria-label="New Year Letter">
+          <div class="letter-card-head">
+            <h3 class="letter-heading">From the Heart</h3>
+            <div class="letter-to-from">
+              <span id="letter-to">TO SACHU</span>
+              <span id="letter-from">FROM ACHU</span>
+            </div>
+          </div>
+          <p id="letter-body" class="letter-body"></p>
+          <span class="letter-heart" aria-hidden="true">♥</span>
+        </article>
+      </div>
+
+      <div class="nav-pill-row">
+        <button type="button" class="circle-nav-btn js-back-hub" aria-label="Back to surprises">←</button>
+        <button type="button" id="to-camera-btn" class="cream-pill-btn">Next <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 5B: GIFT 3 PART 2 — RETRO RED CAMERA PHOTO ROLL              -->
+    <!-- =================================================================== -->
+    <section id="screen-camera" class="screen" aria-label="Moments I Never Want to Forget" hidden>
+      <p class="eyebrow">A MESSAGE FOR YOU • IN PHOTOS</p>
+      <h2 class="serif-title">Moments I never want to <em>forget</em></h2>
+
+      <div class="retro-camera">
+        <!-- Cute White Ribbon Bow Top-Left -->
+        <svg class="camera-bow" viewBox="0 0 80 54" aria-hidden="true">
+          <path d="M40,24 C22,8 8,16 14,30 C18,38 30,34 40,26 C50,34 62,38 66,30 C72,16 58,8 40,24 Z" fill="#f7f0eb" stroke="#cbb8b8" stroke-width="1.8" />
+          <path d="M36,28 L24,48 M44,28 L56,48" stroke="#f7f0eb" stroke-width="5" stroke-linecap="round" />
+          <circle cx="40" cy="25" r="6" fill="#fffaf7" stroke="#cbb8b8" stroke-width="1.6" />
+        </svg>
+
+        <div class="camera-top-bar">
+          <span class="camera-viewfinder"></span>
+          <span class="camera-flash"></span>
+        </div>
+
+        <div class="camera-body-inner">
+          <div class="camera-screen">
+            <span id="cam-counter" class="cam-counter">001/005</span>
+            <img id="cam-photo" alt="Memory roll photo" />
+            <div id="cam-end-card" class="cam-end-card is-hidden">
+              <p class="cam-end-title">END OF ROLL</p>
+              <p class="cam-end-sub">5 memories • 2026</p>
+              <button type="button" id="cam-replay-btn" class="cam-replay-btn">↻ Replay roll</button>
+            </div>
+          </div>
+
+          <div class="camera-side-controls">
+            <button type="button" id="cam-next-btn" class="cam-shutter-btn" title="Next photo" aria-label="Next photo">›</button>
+            <button type="button" id="cam-prev-btn" class="cam-mini-btn" title="Previous photo" aria-label="Previous photo">‹</button>
+          </div>
+        </div>
+      </div>
+
+      <p id="cam-caption" class="cam-caption"></p>
+
+      <div class="nav-pill-row">
+        <button type="button" id="back-to-letter-btn" class="circle-nav-btn" aria-label="Back to letter">←</button>
+        <button type="button" class="cream-pill-btn js-back-hub">Back to surprises ✓</button>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 6: PIXEL HEART -> HERE'S TO 2027 (3 WISHES)                  -->
+    <!-- =================================================================== -->
+    <section id="screen-wishes" class="screen" aria-label="2027 Wishes" hidden>
+      <!-- Part A: Tap Pixel Heart -->
+      <div id="wishes-gate" class="wishes-gate">
+        <p class="eyebrow">OUR 2026</p>
+        <h2 class="serif-title">I made a <em>wish</em></h2>
+        <p class="sub-serif">Three wishes for our 2027</p>
+
+        <button type="button" id="reveal-wishes-btn" class="pixel-heart-hero" aria-label="Reveal 3 wishes for 2027">
+          <svg viewBox="0 0 13 12" shape-rendering="crispEdges" aria-hidden="true">
+            <path d="M2 1h3v1h1v1h1V2h1V1h3v1h1v3h-1v2h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V5H1V2h1V1z" fill="#e85a6f" stroke="#fff2ef" stroke-width="0.45" />
+            <rect x="3" y="3" width="1" height="1" fill="#ffc4cf" />
+          </svg>
+        </button>
+
+        <p class="hint-text">Tap the heart to open them</p>
+      </div>
+
+      <!-- Part B: 3 Cute Cloud Wishes Revealed -->
+      <div id="wishes-revealed" class="wishes-revealed is-hidden">
+        <h2 class="serif-title">Here's to <em>2027</em></h2>
+        <p class="sub-serif">My wishes for us</p>
+
+        <div id="wish-cards-grid" class="wish-cards-grid">
+          <!-- Rendered by script.js -->
+        </div>
+
+        <p id="wishes-signature" class="wishes-signature">Sachu &amp; Achu</p>
+        <button type="button" id="watch-again-btn" class="cream-pill-btn">↻ Watch again</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
